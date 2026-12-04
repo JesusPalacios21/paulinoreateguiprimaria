@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>JAMS 2026 · Invitación</title>
+    <meta name="theme-color" content="#0e2347" />
+    <meta property="og:title" content="JAMS 2026 · Invitación" />
+    <meta
+      property="og:description"
+      content="Juntos Ahora, Mañana y Siempre · I.E. Paulino Reátegui Aguilar"
+    />
+    <meta
+      property="og:image"
+      content="https://TU-DOMINIO.vercel.app/img/head.jpg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;0,700;1,400&family=Pinyon+Script&family=Jost:wght@300;400;500&family=Cinzel:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <canvas id="fx"></canvas>
+    <div id="gate">
+      <div class="logo">
+        <img
+          src="img/insignia.png"
+          alt="Insignia del colegio"
+          onerror="this.remove()"
+        />
+      </div>
+      <p class="cap">Estás invitado</p>
+      <p class="tw" id="tw" aria-label="JAMS 2026"></p>
+      <p class="cap sub">Juntos ahora, mañana y siempre</p>
+      <button class="btn" id="open">Abrir invitación</button>
+    </div>
+    <button id="mus" aria-label="Activar o silenciar música">🔊</button>
+
+    <header id="hero">
+      <div class="ph">
+        <div
+          class="bg"
+          style="
+            background-image:
+              url(&quot;img/head.jpg&quot;),
+              linear-gradient(170deg, #2f5fa8, #163766 55%, #0e2347);
+          "
+        ></div>
+        <div class="hc">
+          <p class="cap" style="--i: 0">Nos graduamos</p>
+          <h1 class="scr" style="--i: 1">JAMS</h1>
+          <p class="cap d" style="--i: 2; letter-spacing: 0.18em">
+            “Juntos Ahora, Mañana y Siempre”
+          </p>
+          <p class="cap d" style="--i: 3; margin-top: 8px">
+            21 · Diciembre · 2026
+          </p>
+          <p class="cap d" style="--i: 4; margin-top: 8px; opacity: 0.85">
+            I.E. N.º 22233 “Paulino Reátegui Aguilar” · 6.º “B”
+          </p>
+        </div>
+      </div>
+      <div class="pn">
+        <p>Promoción JAMS 2026</p>
+        <span class="hrt">♥</span>
+      </div>
+    </header>
+
+    <section class="band white">
+      <div class="in">
+        <h2 class="scr rv">Nos complace invitarte</h2>
+        <div class="ln rv"></div>
+        <p class="txt rv">
+          Con inmensa alegría culminamos esta hermosa etapa de nuestra primaria.
+        </p>
+        <p class="txt rv">
+          Nos honra invitarte a compartir con nosotros la ceremonia y la fiesta
+          de nuestra promoción.
+        </p>
+        <p class="txt rv" style="color: var(--blue)">
+          Tu presencia hará este recuerdo aún más especial.
+        </p>
+        <div class="stf rv">
+          <p class="cap">Padrino</p>
+          <p class="pr">Wilder Fajardo Coello</p>
+          <p class="cap">Madrina</p>
+          <p class="pr">Natalia Aguilar Pachas</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band blue">
+      <div class="in">
+        <h2 class="scr rv">Falta muy poco</h2>
+        <div class="ln rv"></div>
+        <div class="cd rv">
+          <div><b id="d">0</b><span>Días</span></div>
+          <div><b id="h">0</b><span>Horas</span></div>
+          <div><b id="m">0</b><span>Min</span></div>
+          <div><b id="s">0</b><span>Seg</span></div>
+        </div>
+        <div class="row rv" style="margin-top: 34px">
+          <a
+            class="btn"
+            target="_blank"
+            rel="noopener"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Promoci%C3%B3n+JAMS+-+I.E.+22233+Paulino+Re%C3%A1tegui+Aguilar&dates=20261222T000000Z/20261222T050000Z&location=Villa+Real+Luxurry,+Av.+Los+Gonzales+363,+Grocio+Prado,+Chincha"
+            >Guardar en calendario</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="band mist">
+      <div class="in">
+        <h2 class="scr rv">Nuestra promoción</h2>
+        <div class="ln rv"></div>
+        <p class="hint rv">Toca la foto para verla en grande</p>
+        <figure class="solo rv" id="solo">
+          <img
+            src="img/grupal.jpg"
+            alt="Foto de la promoción JAMS"
+            onerror="this.parentNode.hidden = true"
+          />
+          <figcaption>
+            <p class="scr">Nuestra promoción</p>
+            <p class="cap">I.E. N.º 22233 Paulino Reátegui Aguilar</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <div id="lb" role="dialog" aria-label="Foto ampliada">
+      <img id="lbi" alt="" /><button aria-label="Cerrar">×</button>
+    </div>
+
+    <section class="band blue">
+      <div class="in">
+        <h2 class="scr rv">Programa</h2>
+        <div class="ln rv"></div>
+        <div class="tl">
+          <div class="rv">
+            <b>7:00 pm</b>
+            <article>
+              <h3>Recepción</h3>
+              <span>Bienvenida y acomodo de padres, padrinos e invitados</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>7:30 pm</b>
+            <article>
+              <h3>Ingreso triunfal</h3>
+              <span>Nuestros promocionados entran con música y alegría</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>8:00 pm</b>
+            <article>
+              <h3>Palabras de los padrinos</h3>
+              <span>Un momento de gratitud y despedida</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>8:30 pm</b>
+            <article>
+              <h3>Entrega de diplomas</h3>
+              <span>Recuerdos y regalos de los padrinos</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>9:15 pm</b>
+            <article>
+              <h3>Baile con sus padres</h3>
+              <span>Un vals y un abrazo muy especial</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>9:45 pm</b>
+            <article>
+              <h3>Brindis y compartir</h3>
+              <span>Celebramos juntos esta etapa</span>
+            </article>
+          </div>
+        </div>
+        <p
+          class="rv"
+          style="opacity: 0.75; margin-top: 14px; font-size: 0.9rem"
+        >
+          Horarios referenciales
+        </p>
+      </div>
+    </section>
+
+    <section class="band white">
+      <div class="in">
+        <h2 class="scr rv">¿Dónde será?</h2>
+        <div class="ln rv"></div>
+        <div class="card rv">
+          <p class="scr">Villa Real Luxurry</p>
+          <p class="cap" style="margin: 8px 0">
+            Av. Los Gonzales N.º 363 · Grocio Prado · Chincha
+          </p>
+          <p style="margin-bottom: 18px">Lunes 21 de diciembre · 7:00 p. m.</p>
+          <a
+            class="btn rb"
+            target="_blank"
+            rel="noopener"
+            href="https://www.google.com/maps/search/?api=1&query=Villa+Real+Luxurry+Av+Los+Gonzales+363+Grocio+Prado+Chincha+Peru"
+            >Cómo llegar</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="band mist">
+      <div class="in">
+        <h2 class="scr rv">Detalles</h2>
+        <div class="ln rv"></div>
+        <div class="g3">
+          <div class="rv">
+            <i aria-hidden="true">👔</i>
+            <h3>Vestimenta</h3>
+            <p>Elegante para todos los invitados.</p>
+          </div>
+          <div class="rv">
+            <i aria-hidden="true">🎓</i>
+            <h3>Promoción JAMS</h3>
+            <p>Juntos ahora, mañana y siempre.</p>
+          </div>
+          <div class="rv">
+            <i aria-hidden="true">⏰</i>
+            <h3>Puntualidad</h3>
+            <p>Llega unos minutos antes de las 7:00 p. m.</p>
+          </div>
+          <div class="rv">
+            <i aria-hidden="true">📸</i>
+            <h3>Fotos</h3>
+            <p>Habrá un espacio para el recuerdo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band blue" id="rsvp">
+      <div class="in">
+        <h2 class="scr rv">Confirma tu asistencia</h2>
+        <div class="ln rv"></div>
+        <form class="rv" onsubmit="return false;">
+          <label
+            >Tu nombre<input
+              id="nm"
+              placeholder="Nombre y apellido"
+              autocomplete="name"
+          /></label>
+          <label
+            >Personas que asistirán<select id="ng">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+            </select></label
+          >
+          <div class="row">
+            <button class="btn" id="yes" type="button">Sí, asistiré</button>
+            <button class="btn ol" id="no" type="button">No podré ir</button>
+          </div>
+          <div class="row" style="margin-top: 0">
+            <button class="btn ol" id="sh" type="button">
+              Compartir invitación
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer
+      class="band blue"
+      style="padding-bottom: 100px; background: #0e2347"
+    >
+      <div class="in rv">
+        <p class="scr">Gracias por ser parte de nuestra historia</p>
+        <p class="cap" style="margin-top: 14px">JAMS 2026</p>
+        <p style="opacity: 0.7">
+          I.E. N.º 22233 “Paulino Reátegui Aguilar” · 6.º “B”
+        </p>
+      </div>
+    </footer>
+    <script src="index.js"></script>
+  </body>
+</html>
