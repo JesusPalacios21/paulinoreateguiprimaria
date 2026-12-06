@@ -1,5 +1,5 @@
 (function () {
-  var CFG = { wa: "51977748579" /* <-- CAMBIA: 51 + 9 dígitos */ };
+  var CFG = { wa: "51977748679" /* <-- CAMBIA: 51 + 9 dígitos */ };
   var MUSIC_SRC = "music/coloresperzanza.mp3" /* <-- CAMBIA por tu mp3 */,
     MUSIC_VOL = 1;
   var T = new Date("2026-12-21T19:00:00-05:00").getTime(),
